@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment files (contain secrets)
+.env
+.env.local
+.env.*.local
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Claude Code local config (contains hardcoded credentials)
+.claude/
+
+# whoop-mcp lives in its own repo — install via npm (whoop-ai-mcp)
+whoop-mcp/
+
+# SQLite database
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+logs/
+*.log
+
+# npm
+npm-debug.log*
+package-lock.json
